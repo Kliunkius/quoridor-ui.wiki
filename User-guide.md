@@ -3,7 +3,9 @@
 ### Starting the Game
 1. **Launch the Game:** Open Quoridor-UI and arrive at the landing page.
 
-![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/667e4433-1db4-43c2-8b17-d8d14b0fa739)
+![image](https://github.com/Kliu
+***
+nkius/quoridor-ui/assets/60598433/667e4433-1db4-43c2-8b17-d8d14b0fa739)
 
 _1 fig. Landing page._
 
