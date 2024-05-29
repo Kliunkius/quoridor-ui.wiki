@@ -19,7 +19,7 @@ _2 fig. Waiting for opponent message._
 
 ![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/7a96609b-63a4-42fa-adf2-5e69bedb02df)
 
-_3 fig. **Ready **button._
+_3 fig. Button to get ready._
 
 4. **Begin the Game:** Both players must click _**Ready**_ to start the game.
 
