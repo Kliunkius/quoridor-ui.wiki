@@ -35,6 +35,11 @@ _4 fig. Board elements._
 * **Opponent's Character:** Red gargoyle facing you.
 **Turn-Based Play**
 * **Your Turn:** Indicated by a _**Your turn**_ text at the top left or a pulsating blue hue on your current tile.
+
+![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/fa5d75af-6a75-4c04-b172-cce31078f979)
+
+_5 fig. Turn indicator._
+
 * **Actions:** You can either move your character or place a wall during your turn.
 
 **Moving Your Character**
