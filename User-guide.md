@@ -4,10 +4,10 @@
 1. **Launch the Game:** Open Quoridor-UI and arrive at the landing page.
 2. **Join/Create a Game Room:**
 * Enter a desired room code in the text box in the middle of the screen.
-* Click either "Join Game" or "Create Game".
+* Click either _**Join Game**_ or _**Create Game**_.
 * Ensure your room code matches the one your friend uses.
-3. **Waiting for Players:** If you enter a room alone, you may need to wait for your friend. Once both of you are connected, the waiting text will disappear, and a "Ready" button will appear.
-4. **Begin the Game:** Both players must click "Ready" to start the game.
+3. **Waiting for Players:** If you enter a room alone, you may need to wait for your friend. Once both of you are connected, the waiting text will disappear, and a _**Ready**_ button will appear.
+4. **Begin the Game:** Both players must click _**Ready**_ to start the game.
 
 ### Playing the Game
 **Objective**: Your goal is to navigate your character to the opposite side of the board faster than your opponent.
@@ -16,7 +16,7 @@
 * **Your Character:** Blue gargoyle facing forward.
 * **Opponent's Character:** Red gargoyle facing you.
 **Turn-Based Play**
-* **Your Turn:** Indicated by a "Your turn" text at the top left or a pulsating blue hue on your current tile.
+* **Your Turn:** Indicated by a _**Your turn**_ text at the top left or a pulsating blue hue on your current tile.
 * **Actions:** You can either move your character or place a wall during your turn.
 
 **Moving Your Character**
@@ -24,8 +24,8 @@
 * **Blocked Moves:** Your move might be blocked by walls or the other player.
 * **Jumping Over Opponent:** If you encounter another player, you can jump over them to move two tiles forward. If a wall blocks this jump, you can jump diagonally if the path is clear.
 * **Selecting a Move:**
-1. Click on your current tile to highlight all available tiles with a lime hue.
-2. Click one of the highlighted tiles to confirm your move.
+   1. Click on your current tile to highlight all available tiles with a lime hue.
+   2. Click one of the highlighted tiles to confirm your move.
 
 **Placing Walls**
 * **Wall Rules:**
@@ -34,6 +34,6 @@
 * **Placing a Wall:** Hover over the desired location. If the previewed wall is green, click to confirm the placement.
 
 ### Ending the Game
-The game ends when one of the players crosses the entire board. Depending on the result, you will see a text saying "YOU WON" or "YOU LOST".
+The game ends when one of the players crosses the entire board. Depending on the result, you will see a text saying _**YOU WON**_ or _**YOU LOST**_.
 
 Enjoy your game of Quoridor!
