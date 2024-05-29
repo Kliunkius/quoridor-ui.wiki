@@ -37,8 +37,10 @@ _4 fig. Board elements._
 * **Your Turn:** Indicated by a _**Your turn**_ text at the top left or a pulsating blue hue on your current tile.
 
 ![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/fa5d75af-6a75-4c04-b172-cce31078f979)
+![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/210932c5-9750-4790-bcfe-bdb6f48d8c03)
 
-_5 fig. Turn indicator._
+
+_5 fig. Turn indicators._
 
 * **Actions:** You can either move your character or place a wall during your turn.
 
