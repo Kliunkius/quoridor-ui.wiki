@@ -55,13 +55,13 @@ _6 fig. Regular moves._
 
 ![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/c1e0e49b-2de4-4a59-a47e-3d0ec2f4f6c8)
 
-_7 fig. Blocked move left and available jump up._
+_7 fig. Blocked move left, but available jump up._
 
 * **Jumping Over Opponent:** If you encounter another player, you can jump over them to move two tiles in their direction. If a wall blocks this jump, you can jump diagonally if the path is clear.
 
 ![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/330ff586-1856-4a41-adf6-750158bbbe97)
 
-_8 fig. Blocked jump up and diagonal jump up-left, available jump up-right._
+_8 fig. Blocked jump up and diagonal jump up-left, but available jump up-right._
 
 * **Selecting a Move:**
    1. Click on your current tile to highlight all available tiles with a lime hue.
