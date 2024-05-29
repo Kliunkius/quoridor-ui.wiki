@@ -71,6 +71,13 @@ _8 fig. Blocked jump up and diagonal jump up-left, but available jump up-right._
 * **Wall Rules:**
    * Walls are two tiles long and can be placed vertically or horizontally between the tiles.
    * Walls cannot overlap, go outside the board, or make it impossible for any player to reach the finish.
+
+![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/fe60aa44-539d-4614-be11-30d55437f64f)
+
+![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/85389652-e7e4-48c5-b887-dd25427a748d)
+
+![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/4525b1b3-3290-419d-a762-6c20d2ac034d)
+
 * **Placing a Wall:** Hover over the desired location. If the previewed wall is green, click to confirm the placement.
 
 ### Ending the Game
