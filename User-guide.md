@@ -11,6 +11,7 @@
 
 ### Playing the Game
 **Objective**: Your goal is to navigate your character to the opposite side of the board faster than your opponent.
+
 **Characters**
 * **Your Character:** Blue gargoyle facing forward.
 * **Opponent's Character:** Red gargoyle facing you.
@@ -23,8 +24,8 @@
 * **Blocked Moves:** Your move might be blocked by walls or the other player.
 * **Jumping Over Opponent:** If you encounter another player, you can jump over them to move two tiles forward. If a wall blocks this jump, you can jump diagonally if the path is clear.
 * **Selecting a Move:**
-   1. Click on your current tile to highlight all available tiles with a lime hue.
-   2. Click one of the highlighted tiles to confirm your move.
+  1. Click on your current tile to highlight all available tiles with a lime hue.
+  2. Click one of the highlighted tiles to confirm your move.
 
 **Placing Walls**
 * **Wall Rules:**
