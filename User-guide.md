@@ -2,6 +2,8 @@
 
 ### Starting the Game
 1. **Launch the Game:** Open Quoridor-UI and arrive at the landing page.
+![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/667e4433-1db4-43c2-8b17-d8d14b0fa739)
+_1 fig. Landing page._
 2. **Join/Create a Game Room:**
 * Enter a desired room code in the text box in the middle of the screen.
 * Click either _**Join Game**_ or _**Create Game**_.
