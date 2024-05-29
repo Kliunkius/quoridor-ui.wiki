@@ -12,6 +12,15 @@ _1 fig. Landing page._
 * Click either _**Join Game**_ or _**Create Game**_.
 * Ensure your room code matches the one your friend uses.
 3. **Waiting for Players:** If you enter a room alone, you may need to wait for your friend. Once both of you are connected, the waiting text will disappear, and a _**Ready**_ button will appear.
+
+![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/e2ee601e-9a7f-4d30-b002-b0d2016229b5)
+
+_2 fig. Waiting for opponent message._
+
+![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/7a96609b-63a4-42fa-adf2-5e69bedb02df)
+
+_3 fig. **Ready **button._
+
 4. **Begin the Game:** Both players must click _**Ready**_ to start the game.
 
 ### Playing the Game
