@@ -74,9 +74,15 @@ _8 fig. Blocked jump up and diagonal jump up-left, but available jump up-right._
 
 ![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/fe60aa44-539d-4614-be11-30d55437f64f)
 
+_9 fig. Wall unavailable due to overlapping._
+
 ![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/85389652-e7e4-48c5-b887-dd25427a748d)
 
+_10 fig. Wall unavailable due to being outside the board._
+
 ![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/4525b1b3-3290-419d-a762-6c20d2ac034d)
+
+_11 fig. Wall unavailable due to encircling a player._
 
 * **Placing a Wall:** Hover over the desired location. If the previewed wall is green, click to confirm the placement.
 
