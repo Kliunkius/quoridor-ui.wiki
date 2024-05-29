@@ -26,7 +26,7 @@ _3 fig. Button to get ready._
 ### Playing the Game
 **Objective**: Your goal is to navigate your character to the opposite side of the board faster than your opponent.
 
-![image](https://github.com/Kliunkius/quoridor-ui/assets/60598433/a0b5af05-2123-4531-b1f7-a3a9d486a2ee)
+<img width="454" alt="Board" src="https://github.com/Kliunkius/quoridor-ui/assets/60598433/ba6b4bbc-586d-4675-9d2d-1d13b84ca1d2">
 
 _4 fig. Board elements._
 
