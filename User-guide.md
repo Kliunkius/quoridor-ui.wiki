@@ -1,6 +1,6 @@
-### Welcome to the Quoridor-UI User Guide!
+# Welcome to the Quoridor-UI User Guide!
 
-## Starting the Game
+### Starting the Game
 Launch the Game: Open Quoridor-UI and arrive at the landing page.
 Join/Create a Game Room:
 Enter a desired room code in the text box in the middle of the screen.
