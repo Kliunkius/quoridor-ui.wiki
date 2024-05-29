@@ -23,12 +23,12 @@
 * **Blocked Moves:** Your move might be blocked by walls or the other player.
 * **Jumping Over Opponent:** If you encounter another player, you can jump over them to move two tiles forward. If a wall blocks this jump, you can jump diagonally if the path is clear.
 * **Selecting a Move:**
-> 1. Click on your current tile to highlight all available tiles with a lime hue.
-> 2. Click one of the highlighted tiles to confirm your move.
+   1. Click on your current tile to highlight all available tiles with a lime hue.
+   2. Click one of the highlighted tiles to confirm your move.
 
 **Placing Walls**
-   * **Wall Rules:**
-* Walls are two tiles long and can be placed vertically or horizontally between the tiles.
+* **Wall Rules:**
+   * Walls are two tiles long and can be placed vertically or horizontally between the tiles.
    * Walls cannot overlap, go outside the board, or make it impossible for any player to reach the finish.
 * **Placing a Wall:** Hover over the desired location. If the previewed wall is green, click to confirm the placement.
 
